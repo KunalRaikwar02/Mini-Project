@@ -1,0 +1,122 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #151525;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+}
+
+h1 {
+    margin-bottom: 10px;
+    color: #ffcc70;
+}
+
+p {
+    color: #bbb;
+    margin-bottom: 30px;
+}
+
+.wheel-container {
+    position: relative;
+    width: 400px;
+    max-width: 100%;
+    aspect-ratio: 1;
+    margin: auto;
+}
+
+canvas {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+.pointer {
+    position: absolute;
+    top: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-top: 30px solid white;
+    z-index: 2;
+}
+
+button {
+    padding: 12px 22px;
+    background: #ffcc70;
+    color: #222;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+#spinBtn {
+    font-size: 18px;
+}
+
+.input-box {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+.input-box button {
+    margin: 0;
+}
+
+h3 {
+    margin: 20px 0;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    background: #292940;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.delete {
+    background: #ff6464;
+    color: white;
+    padding: 6px 12px;
+    margin: 0;
+}
+
+#result {
+    color: #ffcc70;
+    margin-top: 20px;
+}
+
+@media(max-width: 450px) {
+    .wheel-container {
+        width: 320px;
+    }
+}
